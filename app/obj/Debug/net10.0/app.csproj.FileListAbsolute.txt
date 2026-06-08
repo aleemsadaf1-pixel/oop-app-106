@@ -1,0 +1,21 @@
+C:\Users\Fast Computers\Desktop\app\app\bin\Debug\net10.0\app.exe
+C:\Users\Fast Computers\Desktop\app\app\bin\Debug\net10.0\app.deps.json
+C:\Users\Fast Computers\Desktop\app\app\bin\Debug\net10.0\app.runtimeconfig.json
+C:\Users\Fast Computers\Desktop\app\app\bin\Debug\net10.0\app.dll
+C:\Users\Fast Computers\Desktop\app\app\bin\Debug\net10.0\app.pdb
+C:\Users\Fast Computers\Desktop\app\app\obj\Debug\net10.0\app.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Fast Computers\Desktop\app\app\obj\Debug\net10.0\app.AssemblyInfoInputs.cache
+C:\Users\Fast Computers\Desktop\app\app\obj\Debug\net10.0\app.AssemblyInfo.cs
+C:\Users\Fast Computers\Desktop\app\app\obj\Debug\net10.0\app.csproj.CoreCompileInputs.cache
+C:\Users\Fast Computers\Desktop\app\app\obj\Debug\net10.0\app.dll
+C:\Users\Fast Computers\Desktop\app\app\obj\Debug\net10.0\refint\app.dll
+C:\Users\Fast Computers\Desktop\app\app\obj\Debug\net10.0\app.pdb
+C:\Users\Fast Computers\Desktop\app\app\obj\Debug\net10.0\app.genruntimeconfig.cache
+C:\Users\Fast Computers\Desktop\app\app\obj\Debug\net10.0\ref\app.dll
+D:\desktop\app\app\obj\Debug\net10.0\app.GeneratedMSBuildEditorConfig.editorconfig
+D:\desktop\app\app\obj\Debug\net10.0\app.AssemblyInfoInputs.cache
+D:\desktop\app\app\obj\Debug\net10.0\app.AssemblyInfo.cs
+D:\desktop\app\app\obj\Debug\net10.0\app.csproj.CoreCompileInputs.cache
+D:\desktop\app\app\obj\Debug\net10.0\app.dll
+D:\desktop\app\app\obj\Debug\net10.0\refint\app.dll
+D:\desktop\app\app\obj\Debug\net10.0\app.pdb
